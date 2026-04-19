@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Desafio de Reaccion</string>
+    <string name="action_settings">Settings</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="puntajes">Mejores puntajes</string>
+    <string name="volver">Volver</string>
+    <string name="juego_terminado">Juego terminado</string>
+    <string name="total_score">Total de score: 0</string>
+    <string name="aciertos">Aciertos: 0</string>
+    <string name="tiempo_promedio">Tiempo promedio: 0 ms</string>
+    <string name="jugar_again">Volver a jugar</string>
+    <string name="siguiente_nivel">Siguiente nivel</string>
+    <string name="menu_principal">Menu principal</string>
+    <string name="nombre_jugador">Nombre del jugador</string>
+    <string name="cant_iteraciones">Cantidad de iteraciones (def: 20)</string>
+    <string name="tiempo_max">Tiempo maximo de reaccion</string>
+    <string name="incremento_diff">Incremento dinamico de dificultad</string>
+    <string name="reaccion_inv">Habilitar modo reaccion inversa</string>
+    <string name="jugar">JUGAR</string>
+    <string name="stats">ESTADISTICAS</string>
+    <string name="iteracion">Iteración: 0/20</string>
+    <string name="preparado">PREPARADO</string>
+</resources>
